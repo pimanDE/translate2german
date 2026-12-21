@@ -2,7 +2,7 @@
 #
 # Weboberfläche des Pi-hole auf deutsch übersetzen
 # getestet auf Raspberry Pi OS Lite Debian Version 13 (trixie) vom 06.10.2026
-# getestet auf Pi-hole Version Core v6.6 - FTL Version v6.9 - Web Interface Version v6.6.1
+# getestet auf Pi-hole Version Core v6.7 - FTL Version v6.9.1 - Web Interface Version v6.6.2
 # https://pi-hole.net/
 #
 # Benutzung auf eigene Gefahr!
@@ -1060,7 +1060,7 @@ sudo rpl --encoding UTF-8 'using a more specific search term or increase N.' 'bi
 # /var/www/html/admin/scripts/js/settings.js
 sudo rpl --encoding UTF-8 'Expert level setting' 'Einstellung auf Expertenebene' /var/www/html/admin/scripts/js/settings.js
 sudo rpl --encoding UTF-8 'Setting requires FTL restart on change' 'Einstellung erfordert bei Änderung einen FTL-Neustart' /var/www/html/admin/scripts/js/settings.js
-sudo rpl --encoding UTF-8 'Settings overwritten by an environmental variable are read-only' 'Einstellungen, die durch eine Umgebungsvariable überschrieben werden, sind schreibgeschützt.' /var/www/html/admin/scripts/js/settings.js
+sudo rpl --encoding UTF-8 'Settings overwritten by an environment variable are read-only' 'Einstellungen, die durch eine Umgebungsvariable überschrieben werden, sind schreibgeschützt.' /var/www/html/admin/scripts/js/settings.js
 sudo rpl --encoding UTF-8 'Successfully saved and applied settings' 'Die Einstellungen wurden erfolgreich gespeichert und angewendet.' /var/www/html/admin/scripts/js/settings.js
 sudo rpl --encoding UTF-8 'Error while applying settings' 'Fehler beim Anwenden der Einstellungen' /var/www/html/admin/scripts/js/settings.js
 
@@ -1071,7 +1071,7 @@ sudo rpl --encoding UTF-8 'Available options:' 'Verfügbare Optionen:' /var/www/
 sudo rpl --encoding UTF-8 'Allowed value:' 'Zulässiger Wert:' /var/www/html/admin/scripts/js/settings-advanced.js
 sudo rpl --encoding UTF-8 'Modified from default' 'Geändert vom Standard' /var/www/html/admin/scripts/js/settings-advanced.js
 sudo rpl --encoding UTF-8 'Setting requires FTL restart on change' 'Die Einstellung erfordert bei Änderung einen FTL-Neustart' /var/www/html/admin/scripts/js/settings-advanced.js
-sudo rpl --encoding UTF-8 'Settings overwritten by an environmental variable are read-only' 'Einstellungen, die durch eine Umgebungsvariable überschrieben werden, sind schreibgeschützt.' /var/www/html/admin/scripts/js/settings-advanced.js
+sudo rpl --encoding UTF-8 'Settings overwritten by an environment variable are read-only' 'Einstellungen, die durch eine Umgebungsvariable überschrieben werden, sind schreibgeschützt.' /var/www/html/admin/scripts/js/settings-advanced.js
 sudo rpl --encoding UTF-8 'Default Value:' 'Standardwert:' /var/www/html/admin/scripts/js/settings-advanced.js
 sudo rpl --encoding UTF-8 '>Value ' '>Wert ' /var/www/html/admin/scripts/js/settings-advanced.js
 sudo rpl --encoding UTF-8 '<small>\(string\)' '<small>(Zeichenkette)' /var/www/html/admin/scripts/js/settings-advanced.js
@@ -1414,20 +1414,12 @@ sudo rpl --encoding UTF-8 'Swapping databases' 'Austausch der Datenbanken' /opt/
 sudo rpl --encoding UTF-8 'Unable to clean current database for backup' 'Die aktuelle Datenbank kann für die Sicherung nicht bereinigt werden' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'The old database remains available' 'Die alte Datenbank ist weiterhin verfügbar' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 '\${CROSS\} Unable to update gravity timestamp in database' '${CROSS} Zeitstempel der Gravity-Datenbank kann nicht aktualisiert werden' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Migrated from ' 'Migriert von ' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Unable to fill table ' 'Tabelle kann nicht gefüllt werden ' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'in database \$\{gravityDBfile\}' 'in der Datenbank ${gravityDBfile}' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Unable to backup ' 'Sicherung nicht möglich' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Unable to remove ' 'Entfernen nicht möglich' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Unable to update number of domains in adlist with ID' 'Die Anzahl der Domains in der Blockliste mit der ID' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'in database \$\{gravityTEMPfile\}' 'kann in der Datenbank nicht aktualisiert werden. ${gravityTEMPfile}' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Unable to update status of adlist with ID' 'Der Status der Blockliste mit der ID' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 '\$\{INFO\} Creating new gravity database' '${INFO} Erstellen einer neuen Gravity-Datenbank' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Error creating new gravity database. Please contact support.' 'Fehler beim Erstellen einer neuen Gravity-Datenbank. Bitte kontaktieren Sie den Support.' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Migrating content of \$\{adListFile\} into new database' 'Migrieren des Inhalts von ${adListFile} in die neue Datenbank.' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Migrating content of \$\{blacklistFile\} into new database' 'Migrieren des Inhalts von ${blacklistFile} in die neue Datenbank.' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Migrating content of \$\{whitelistFile\} into new database' 'Migrieren des Inhalts von ${whitelistFile} in die neue Datenbank.' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Migrating content of \$\{regexFile\} into new database' 'Migrieren des Inhalts von ${regexFile} in die neue Datenbank.' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 '\$\{TICK\} DNS resolution is available' '${TICK} DNS-Auflösung ist verfügbar' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'DNS resolution is currently unavailable' 'Die DNS-Auflösung ist derzeitig nicht verfügbar!' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Waiting up to 120 seconds for DNS resolution...' 'Bis zu 2 Minuten auf die DNS-Auflösung warten...' /opt/pihole/gravity.sh
@@ -1501,9 +1493,7 @@ sudo rpl --encoding UTF-8 'Recovery failed. Try \\"pihole -g -r recreate\\" inst
 sudo rpl --encoding UTF-8 'Optimizing database' 'Optimierung der Datenbank' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Unable to optimize database ' 'Die Datenbank kann nicht optimiert werden' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 '\{recover,recreate\}' '{wiederherstellen, neu erstellen}' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Update domains from blocklists specified in adlists.list' 'Domains aus den in adlists.list angegebenen Blocklisten aktualisieren' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Options:' 'Optionen:' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Force the download of all specified blocklists' 'Erzwingt den Download aller angegebenen Blocklisten' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Show this help dialog' 'Zeigt die Hilfe an' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Attempt to repair gravity database' 'Versuche, die Gravity-Datenbank zu reparieren' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Available options:' 'Verfügbare Optionen:' /opt/pihole/gravity.sh
@@ -1517,12 +1507,7 @@ sudo rpl --encoding UTF-8 "consuming a lot of resources and shouldn\'t be" "Aufg
 sudo rpl --encoding UTF-8 'performed unnecessarily.' 'durchgeführt werden sollte.' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Create a new gravity database file from scratch.' 'Erstellen Sie eine Gravity-Datenbankdatei von Grund auf neu.' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'This will remove your existing gravity database' 'Dadurch wird Ihre vorhandene Gravity-Datenbank' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'and create a new file from scratch. If you still' 'entfernt und eine neue Datei wird erstellt. Wenn Sie' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'have the migration backup created when migrating' 'bei der Migration auf Pi-hole v5.0 das Migrations-Backup' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'to Pi-hole v5.0, Pi-hole will import these files.' 'erstellen lassen, importiert Pi-hole diese Dateien.' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'No DNS resolution available. Please contact support.' 'Es ist keine DNS-Auflösung verfügbar. Bitte kontaktieren Sie den Support.' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Recreating gravity database from migration backup' 'Wiederherstellung der Gravity-Datenbank aus der Migrationssicherung' /opt/pihole/gravity.sh
-sudo rpl --encoding UTF-8 'Unable to migrate to database. Please contact support.' 'Die Migration der Datenbank ist nicht möglich. Bitte kontaktieren Sie den Support.' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Deleting existing list cache' 'Löschen des bestehenden List-Caches' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Unable to create gravity database. Please try again later. If the problem persists, please contact support.' 'Die Gravity-Datenbank kann nicht erstellt werden. Bitte versuchen Sie es später erneut. Wenn das Problem weiterhin besteht, wenden Sie sich bitte an den Support.' /opt/pihole/gravity.sh
 sudo rpl --encoding UTF-8 'Unable to create database. Please contact support.' 'Die Gravity-Datenbank kann nicht erstellt werden. Bitte kontaktieren Sie den Support.' /opt/pihole/gravity.sh
@@ -1536,7 +1521,6 @@ sudo rpl --encoding UTF-8 'DNS service is NOT running' 'DNS Dienst läuft nicht!
 sudo rpl --encoding UTF-8 'DNS service is NOT listening' 'DNS Dienst hört NICHT!' /usr/local/bin/pihole
 sudo rpl --encoding UTF-8 'FTL is listening on port' 'FTL hört am Port' /usr/local/bin/pihole
 sudo rpl --encoding UTF-8 'Pi-hole blocking is enabled' 'Pi-hole ist aktiviert' /usr/local/bin/pihole
-sudo rpl --encoding UTF-8 'Pi-hole blocking is disabled' 'Pi-hole ist deaktiviert!' /usr/local/bin/pihole
 sudo rpl --encoding UTF-8 'Warning: Query logging is disabled' 'Warnung: Anfrageprotokollierung ist deaktiviert' /usr/local/bin/pihole
 sudo rpl --encoding UTF-8 'Press Ctrl-C to exit' 'Drücke Ctrl-C um zu beenden' /usr/local/bin/pihole
 sudo rpl --encoding UTF-8 'Please do not call Tricorder directly' 'Bitte rufen Sie Tricorder Funktion nicht direkt auf' /usr/local/bin/pihole
